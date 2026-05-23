@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<books>
+    <book>
+        <title>AI Basics</title>
+        <author>John Doe</author>
+    </book>
+    <book>
+        <title>Data Science</title>
+        <author>Jane Smith</author>
+    </book>
+</books>
